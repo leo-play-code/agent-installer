@@ -1,0 +1,7 @@
+# 會被「安裝」與「自動同步」的 agent。每列：顯示名|GitHub repo|相對 HERMES_ROOT 的路徑
+# 新增 agent：push 到 GitHub 後在這裡加一列即可。
+# 注意：coding-agent 底下的 projects 不列在這（各自獨立，你自己 git pull，不自動同步）。
+coding-agent-framework|coding-agent-framework|agent/coding-agent
+coding-agent-test|coding-agent-test|agent/coding-agent-test
+design-extract|design-md-agent|agent/design-extract
+erp-agent|erp-agent|erp-agent
